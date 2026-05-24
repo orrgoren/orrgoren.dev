@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\orrgoren\\\\code\\\\orrgoren.dev\" -ErrorAction SilentlyContinue; if \\(-not \\(Test-Path \"C:\\\\Users\\\\orrgoren\\\\code\\\\orrgoren.dev\"\\)\\) { Write-Host \"Directory does not exist\" })"
+    ]
+  }
+}
