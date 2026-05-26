@@ -1,45 +1,313 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Orr Goren</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital@0;1&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <div class="noise"></div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <header>
-      <span class="logo">orr goren</span>
-    </header>
+  <title>Orr Goren — Engineering Team Lead & Backend Engineer</title>
+  <meta name="description" content="Orr Goren is an Engineering Team Lead and backend engineer based in Israel, specialising in scalable distributed systems, real-time data pipelines, and AI-powered automation with Typescript, Python, AWS, and Kubernetes." />
+  <meta name="keywords" content="Orr Goren, Engineering Team Lead, Backend Engineer, Software Engineer, Python, AWS, Kubernetes, NestJS, FastAPI, distributed systems, Israel" />
+  <meta name="author" content="Orr Goren" />
+  <link rel="canonical" href="https://orrgoren.dev" />
 
-    <main>
-      <div class="card">
-        <div class="card-inner">
-          <p class="eyebrow">Personal portfolio</p>
-          <h1>
-            Something<br />
-            <em>beautiful</em><br />
-            is in the making.
-          </h1>
-          <p class="sub">Check back soon &mdash; good things take time.</p>
-          <div class="dots">
-            <span></span>
-            <span></span>
-            <span></span>
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://orrgoren.dev" />
+  <meta property="og:title"       content="Orr Goren — Engineering Team Lead & Backend Engineer" />
+  <meta property="og:description" content="Backend engineer specialising in scalable systems and AI-powered automation. Typescript · Python · AWS · Kubernetes. Based in Israel." />
+
+  <!-- Twitter -->
+  <meta name="twitter:card"        content="summary" />
+  <meta name="twitter:title"       content="Orr Goren — Engineering Team Lead" />
+  <meta name="twitter:description" content="Backend engineer specialising in scalable systems and AI-powered automation." />
+
+  <!-- JSON-LD Person schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Orr Goren",
+    "jobTitle": "Engineering Team Lead",
+    "url": "https://orrgoren.dev",
+    "email": "orrgorenn@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Rishon LeZion", "addressCountry": "IL" },
+    "sameAs": ["https://www.linkedin.com/in/orrgoren/"],
+    "knowsAbout": ["Typescript", "Python","NestJS","FastAPI","AWS","Kubernetes","Redis","PostgreSQL","Backend Development","Distributed Systems","Real-time Data Processing","AI Automation"],
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Holon Institute of Technology" }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAV ───────────────────────────────────────────── -->
+  <nav id="nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand">Orr Goren</a>
+      <ul class="nav-links" role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ── HERO ──────────────────────────────────────────── -->
+    <section id="hero">
+      <div class="container hero-layout">
+        <div class="hero-text">
+          <p class="hero-eyebrow">Engineering Team Lead &amp; Backend Engineer</p>
+          <h1 class="hero-name">Orr <em>Goren.</em></h1>
+          <p class="hero-bio">
+            Building scalable distributed systems and AI-powered automation workflows.
+            6+ years delivering production infrastructure across media tech, SaaS, and digital products —
+            from real-time video pipelines to cloud-native backends serving millions of events.
+          </p>
+          <div class="hero-links">
+            <a href="mailto:orrgorenn@gmail.com" class="btn">Get in touch</a>
+            <a href="https://www.linkedin.com/in/orrgoren/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LinkedIn ↗</a>
+          </div>
+        </div>
+        <aside class="hero-meta" aria-label="Quick facts">
+          <dl>
+            <div class="meta-row">
+              <dt>Location</dt>
+              <dd>Rishon LeZion, Israel</dd>
+            </div>
+            <div class="meta-row">
+              <dt>Current</dt>
+              <dd>Pixellot</dd>
+            </div>
+            <div class="meta-row">
+              <dt>Email</dt>
+              <dd><a href="mailto:orrgorenn@gmail.com">orrgorenn@gmail.com</a></dd>
+            </div>
+            <div class="meta-row">
+              <dt>Languages</dt>
+              <dd>Hebrew · English · Russian</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ── ABOUT ─────────────────────────────────────────── -->
+    <section id="about" aria-labelledby="about-h">
+      <div class="container">
+        <h2 id="about-h" class="sec-title fade-up">About</h2>
+        <div class="about-body fade-up">
+          <p>
+            I'm a backend engineer with a track record of leading high-impact engineering work across AI,
+            media tech, and enterprise SaaS. My focus is on <strong>high-throughput distributed architectures</strong> —
+            systems that process data in real time, scale automatically under load, and stay resilient in production.
+          </p>
+          <p>
+            At <strong>Pixellot</strong>, I design real-time HLS video processing pipelines and Kubernetes
+            autoscaling infrastructure for AI-automated sports production. At <strong>ZoomInfo</strong>,
+            I reduced cloud costs by ~20% and built async data processing platforms using Celery, Redis,
+            and multiple database systems. Earlier, I founded a digital agency delivering SEO-optimised
+            web applications for clients across Israel.
+          </p>
+          <p>
+            I hold a BSc in Computer Science from Holon Institute of Technology, and I'm fluent in Hebrew, English,
+            and Russian. I bring engineering depth and business clarity to every team I work with.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── EXPERIENCE ────────────────────────────────────── -->
+    <section id="experience" aria-labelledby="exp-h">
+      <div class="container">
+        <h2 id="exp-h" class="sec-title fade-up">Experience</h2>
+
+        <div class="exp-list">
+
+          <article class="exp-item fade-up" itemscope itemtype="https://schema.org/WorkExperience">
+            <header class="exp-head">
+              <div class="exp-co-wrap">
+                <h3 class="exp-co" itemprop="name">Pixellot</h3>
+                <span class="exp-badge">Current</span>
+              </div>
+              <div class="exp-title-row">
+                <span class="exp-role" itemprop="roleName">Software Engineer</span>
+                <time class="exp-date" itemprop="startDate" datetime="2025-09">Sep 2025 — Present</time>
+              </div>
+            </header>
+            <p class="exp-desc" itemprop="description">
+              AI-automated sports video &amp; analytics platform. Designed and built real-time HLS stream
+              ingestion and highlight detection systems. Architected Kubernetes autoscaling infrastructure
+              using KEDA and Karpenter, driven by RabbitMQ queue depth metrics to scale dynamically under load.
+              Developed high-throughput distributed media processing services in NestJS and Python.
+              Managed AWS RDS/PostgreSQL with security hardening and fine-grained permission models.
+            </p>
+            <ul class="exp-stack" aria-label="Technologies used">
+              <li>NestJS</li><li>Python</li><li>Kubernetes</li><li>AWS</li>
+              <li>RabbitMQ</li><li>KEDA</li><li>PostgreSQL</li><li>HLS</li>
+            </ul>
+          </article>
+
+          <article class="exp-item fade-up">
+            <header class="exp-head">
+              <div class="exp-co-wrap">
+                <h3 class="exp-co">ZoomInfo</h3>
+              </div>
+              <div class="exp-title-row">
+                <span class="exp-role">Software Engineer <span class="exp-note">· Chorus.ai</span></span>
+                <time class="exp-date" datetime="2022-06">Jun 2022 — Sep 2025</time>
+              </div>
+            </header>
+            <p class="exp-desc">
+              Worked on the Chorus.ai conversation intelligence product. Led integration of third-party services
+              with async processing via Celery. Designed and delivered real-time data analysis solutions and
+              reduced cloud infrastructure costs by ~20% through systematic performance optimisation.
+              Worked across MySQL, MongoDB, DocumentDB, and Redis.
+            </p>
+            <ul class="exp-stack" aria-label="Technologies used">
+              <li>Python</li><li>Celery</li><li>Redis</li><li>MySQL</li>
+              <li>MongoDB</li><li>PostgreSQL</li><li>DocumentDB</li>
+            </ul>
+          </article>
+
+          <article class="exp-item fade-up">
+            <header class="exp-head">
+              <div class="exp-co-wrap">
+                <h3 class="exp-co">goren.</h3>
+              </div>
+              <div class="exp-title-row">
+                <span class="exp-role">Founder &amp; Backend Engineer</span>
+                <time class="exp-date" datetime="2019-03">Mar 2019 — Jun 2022</time>
+              </div>
+            </header>
+            <p class="exp-desc">
+              Founded a digital agency delivering high-performance web applications, managed paid campaigns,
+              and crafted strategic SEO-optimised platforms. Built responsive, maintainable solutions
+              with Next.js, React, and Node.js — translating client business goals into scalable technical products.
+            </p>
+            <ul class="exp-stack" aria-label="Technologies used">
+              <li>Next.js</li><li>React</li><li>Node.js</li><li>SEO</li>
+            </ul>
+          </article>
+
+          <article class="exp-item exp-item--minor fade-up">
+            <header class="exp-head">
+              <div class="exp-co-wrap">
+                <h3 class="exp-co">IDF — Unit 9900</h3>
+              </div>
+              <div class="exp-title-row">
+                <span class="exp-role">Staff Sergeant · Intelligence Corps</span>
+                <time class="exp-date" datetime="2013-07">Jul 2013 — Jun 2016</time>
+              </div>
+            </header>
+            <p class="exp-desc">
+              Served in Israel's elite geospatial intelligence unit.
+              Recipient of the Excellence Award in Operation Protective Edge.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SKILLS ─────────────────────────────────────────── -->
+    <section id="skills" aria-labelledby="skills-h">
+      <div class="container">
+        <h2 id="skills-h" class="sec-title fade-up">Skills &amp; Technologies</h2>
+        <div class="skills-grid fade-up">
+          <div class="skill-group">
+            <h3>Frontend</h3>
+            <ul role="list">
+              <li>React</li>
+              <li>Next.js</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Backend</h3>
+            <ul role="list">
+              <li>Python</li>
+              <li>NestJS</li>
+              <li>FastAPI</li>
+              <li>Node.js</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Data</h3>
+            <ul role="list">
+              <li>PostgreSQL</li>
+              <li>MySQL</li>
+              <li>MongoDB</li>
+              <li>Redis</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Cloud &amp; Infra</h3>
+            <ul role="list">
+              <li>AWS</li>
+              <li>Kubernetes</li>
+              <li>KEDA / Karpenter</li>
+              <li>RabbitMQ</li>
+              <li>Celery</li>
+              <li>CI/CD</li>
+            </ul>
           </div>
         </div>
       </div>
-    </main>
+    </section>
 
-    <footer>
-      <span>&copy; 2026 Orr Goren</span>
-    </footer>
-  </body>
+    <!-- ── EDUCATION ──────────────────────────────────────── -->
+    <section id="education" aria-labelledby="edu-h">
+      <div class="container">
+        <h2 id="edu-h" class="sec-title fade-up">Education</h2>
+        <div class="edu-list">
+          <div class="edu-item fade-up">
+            <div>
+              <h3 class="edu-inst">Holon Institute of Technology</h3>
+              <p class="edu-degree">BSc, Computer Science</p>
+            </div>
+            <time class="edu-date" datetime="2019">2019 – 2022</time>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CONTACT ────────────────────────────────────────── -->
+    <section id="contact" aria-labelledby="contact-h">
+      <div class="container">
+        <div class="contact-block">
+          <h2 id="contact-h" class="contact-headline fade-up">
+            <em>Let's talk.</em>
+          </h2>
+          <div class="contact-links fade-up">
+            <a href="mailto:orrgorenn@gmail.com" class="contact-link">
+              orrgorenn@gmail.com <span aria-hidden="true">↗</span>
+            </a>
+            <a href="https://www.linkedin.com/in/orrgoren/" target="_blank" rel="noopener noreferrer" class="contact-link">
+              linkedin.com/in/orrgoren <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── FOOTER ─────────────────────────────────────────── -->
+  <footer>
+    <div class="container footer-inner">
+      <p>Orr Goren &mdash; Engineering Team Lead &amp; Backend Engineer</p>
+      <p>&copy; 2026</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
 </html>

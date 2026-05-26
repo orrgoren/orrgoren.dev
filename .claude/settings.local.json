@@ -1,7 +1,13 @@
 {
   "permissions": {
     "allow": [
-      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\orrgoren\\\\code\\\\orrgoren.dev\" -ErrorAction SilentlyContinue; if \\(-not \\(Test-Path \"C:\\\\Users\\\\orrgoren\\\\code\\\\orrgoren.dev\"\\)\\) { Write-Host \"Directory does not exist\" })"
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\orrgoren\\\\code\\\\orrgoren.dev\" -ErrorAction SilentlyContinue; if \\(-not \\(Test-Path \"C:\\\\Users\\\\orrgoren\\\\code\\\\orrgoren.dev\"\\)\\) { Write-Host \"Directory does not exist\" })",
+      "WebFetch(domain:ogoren-portfolio.vercel.app)",
+      "WebFetch(domain:www.linkedin.com)",
+      "Bash(start *)",
+      "Bash(python -m http.server 8787)",
+      "Bash(npx playwright *)",
+      "Bash(powershell -Command \"\\(Get-Content index.html\\) -replace 'class=\\\\\"sec-title\\\\\"', 'class=\\\\\"sec-title fade-up\\\\\"' -replace 'class=\\\\\"about-body\\\\\"', 'class=\\\\\"about-body fade-up\\\\\"' -replace 'class=\\\\\"exp-item\\\\\"', 'class=\\\\\"exp-item fade-up\\\\\"' -replace 'class=\\\\\"exp-item exp-item--minor\\\\\"', 'class=\\\\\"exp-item exp-item--minor fade-up\\\\\"' -replace 'class=\\\\\"skills-grid\\\\\"', 'class=\\\\\"skills-grid fade-up\\\\\"' -replace 'class=\\\\\"edu-item\\\\\"', 'class=\\\\\"edu-item fade-up\\\\\"' -replace 'class=\\\\\"contact-headline\\\\\"', 'class=\\\\\"contact-headline fade-up\\\\\"' -replace 'class=\\\\\"contact-links\\\\\"', 'class=\\\\\"contact-links fade-up\\\\\"' | Set-Content index.html\")"
     ]
   }
 }
